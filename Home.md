@@ -1,4 +1,4 @@
-Welcome to the ops wiki!
+## Welcome to the DKAN ops guide!
 
 * [Ops board](https://github.com/GetDKAN/ops/projects/1)
 * [Website board](https://github.com/GetDKAN/website/projects/1)
