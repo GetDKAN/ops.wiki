@@ -7,6 +7,7 @@
 
 Official DKAN social media accounts:
 
+* [DKAN Slack](https://dkan.slack.com)
 * [Twitter](https://twitter.com/getdkan)
 * [Medium](https://medium.com/dkan-blog)
 * [YouTube](https://www.youtube.com/channel/UCl7qFUCkyh32lss4EjQEUXg)
