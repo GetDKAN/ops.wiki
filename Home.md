@@ -1,1 +1,1 @@
-Welcome to the DKAN ops guide!
+Welcome to the wiki!
