@@ -1,4 +1,4 @@
-These are social and community accounts for DKAN:
+Official DKAN accounts:
 
 * [Slack](https://dkan.slack.com/)
 * [Twitter](https://twitter.com/getdkan)
