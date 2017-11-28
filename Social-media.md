@@ -19,3 +19,6 @@ Other official DKAN accounts:
 * [YouTube](https://www.youtube.com/channel/UCl7qFUCkyh32lss4EjQEUXg)
 * [Drupal](https://www.drupal.org/project/dkan)
 * [Eventbrite](https://www.eventbrite.com/o/dkan-14793986036)
+
+Email:
+info@getdkan.com
