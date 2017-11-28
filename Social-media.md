@@ -11,8 +11,8 @@ Official DKAN social media accounts:
 * [Slack](https://dkan.slack.com/)
 * [Twitter](https://twitter.com/getdkan)
 * [Medium](https://medium.com/dkan-blog)
-* [Facebook] (facebook.com/getdkan)
-* [LinkedIn] (https://www.linkedin.com/company/dkan/)
+* [Facebook](facebook.com/getdkan)
+* [LinkedIn](https://www.linkedin.com/company/dkan/)
 
 Other official DKAN accounts:
 * [GitHub](https://github.com/getdkan)
