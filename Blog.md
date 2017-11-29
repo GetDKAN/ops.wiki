@@ -8,3 +8,9 @@ How to contribute to the DKAN blog:
 * When completed [submit a new issue](https://github.com/GetDKAN/ops/issues/new),  with a link to the Google doc, label as 'content' and assign to @lukefretwell. All editing/correspondence will occur in the Google doc.
 * Once editorial is finalized, publish your post to [Medium](https://medium.com/).
 * Add your Medium username to the GitHub issue ticket, we'll add you as a contributor and publish your post to the [DKAN blog](https://medium.com/dkan-blog).
+
+## Releases posts
+
+* Add 'Get involved with DKAN' section to bottom of post
+* Link to release in first reference of post
+* Example: https://medium.com/dkan-blog/dkan-1-14-b9731d7ca181
