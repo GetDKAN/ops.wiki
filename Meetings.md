@@ -2,5 +2,5 @@ All Project DKAN meetings are scheduled and documented in the [DKAN calendar](ht
 
 Key meetings:
 
-* Project DKAN check-in (twice-weekly - [meeting notes](https://docs.google.com/document/d/1AOQQL6eVDsHrjunBi0ItaAb5iWNIEqoZnFHGM3jbHlM/edit?usp=sharing))
+* Project DKAN check-in (twice-weekly / [meeting notes](https://docs.google.com/document/d/1AOQQL6eVDsHrjunBi0ItaAb5iWNIEqoZnFHGM3jbHlM/edit?usp=sharing))
 * DKAN documentation planning ( monthly )
