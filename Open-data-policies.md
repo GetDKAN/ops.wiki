@@ -1,6 +1,6 @@
 ## Policy response (TEMPLATE)
 
-_([See example](https://mymadison.io/documents/CityofSiouxFallsOpenDataProgram))_
+_([See example](https://mymadison.io/documents/CityofSiouxFallsOpenDataProgram) under 'Open Data Portal')_
 
 Thank you for providing the opportunity to publicly comment on your open data policy. Congratulations on embracing an open approach to open data from the start.
 
