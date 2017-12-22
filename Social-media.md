@@ -28,7 +28,7 @@ Other:
 
 ## Engagement checklist
 
-* Review Slack [#general](https://dkan.slack.com/messages/C38VAUZ09/?) - send welcome messages to new members
+* Review Slack [#general](https://dkan.slack.com/messages/C38VAUZ09/?) - DM [welcome message](https://github.com/GetDKAN/ops/wiki/Social-media#slack) to new members
 * Follow new/relevant Twitter followers
 * Retweet relevant @ tweets to @getKDAN
 * Post any DKAN-mentioned articles to DKAN Twitter, LinkedIn, Facebook accounts
