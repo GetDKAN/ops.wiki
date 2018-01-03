@@ -1,4 +1,4 @@
-The Project DKAN teams holds monthly retrospectives to evaluate:
+Project DKAN retrospectives on held monthly (fourth Fridays) to evaluate:
 
 * what worked well
 * what didn't work well
