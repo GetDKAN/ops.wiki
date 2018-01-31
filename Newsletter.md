@@ -11,4 +11,4 @@ The DKAN newsletter is sent monthly on the last Wednesday of the month via [Mail
 * Use 'DKAN Newsletter' template
 * Design newsletter
 * Send test to @kimwdavidson @stefaniefgray (add comments in the respective GitHub issue ticket - [example](https://github.com/GetDKAN/ops/issues/103))
-* Once finalize, send to list
+* Once finalized, send to list
