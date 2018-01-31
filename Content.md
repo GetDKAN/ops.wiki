@@ -21,7 +21,7 @@ The Project DKAN content team meets monthly on the fourth Wednesday to review co
 
 ## Content check-in
 
-- [create new issue ticket](https://github.com/GetDKAN/ops/issues/new) - use 'Content check-in' checklist
+- [create new issue ticket](https://github.com/GetDKAN/ops/issues/new) (use 'Content check-in' checklist)
 
 ## Ideas
 
