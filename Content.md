@@ -1,6 +1,6 @@
 ## Calendar
 
-The Project DKAN editorial team meets monthly on the fourth Wednesday to review content (recurring + evergreen) strategy and execution.
+The Project DKAN content team meets monthly on the fourth Wednesday to review content (recurring + evergreen) strategy and execution.
 
 ## Sources
 
@@ -18,6 +18,10 @@ The Project DKAN editorial team meets monthly on the fourth Wednesday to review 
 * [DKAN as an Open Organization](https://docs.google.com/presentation/d/1ysKIGuSEmSQ9cRjxpEURK95MgqMCQ02uCVv7vTV5z28/edit?usp=sharing)
 * [DKAN Guide to Open Data](https://getdkan.org/opendataguide/)
 * [DKAN Documentation](https://docs.getdkan.com/)
+
+## Content check-in
+
+- [create new issue ticket](https://github.com/GetDKAN/ops/issues/new) - use 'Content check-in' checklist
 
 ## Ideas
 
