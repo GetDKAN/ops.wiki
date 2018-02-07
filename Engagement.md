@@ -2,7 +2,7 @@ The Project DKAN engagement team meets monthly on the first Wednesday to review 
 
 ## Platforms
 
-We use the following tools for engaging with the DKAN community:
+We use the following tools to engage with the DKAN community:
 
 * [Website](https://getdkan.org)
 * [Slack](https://dkansignup.herokuapp.com/)
