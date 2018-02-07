@@ -11,7 +11,7 @@ All Project DKAN meetings and events are scheduled and documented in the [DKAN c
 ## Recurring meetings
 
 * Project DKAN check-in (Weekly on Tuesday, Thursday - [meeting notes](https://docs.google.com/document/d/1AOQQL6eVDsHrjunBi0ItaAb5iWNIEqoZnFHGM3jbHlM/edit?usp=sharing))
-* DKAN documentation (Monthly on the first Friday)
+* DKAN documentation planning (Monthly on the first Friday)
 * DKAN content review (Monthly on the fourth Wednesday)
 * DKAN engagement review (Monthly on the first Wednesday)
 * DKAN security review (Monthly on the fourth Wednesday)
