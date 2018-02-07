@@ -14,10 +14,9 @@ The Project DKAN content team meets monthly on the fourth Wednesday to review co
 
 ## Evergreen
 
+* [DKAN Documentation](https://docs.getdkan.com/)
 * [DKAN Deck](https://docs.google.com/presentation/d/10qo7XI8dQCfDwlMu2hWAErBVV1cV4kAn62oDwCI7Ew4/edit?usp=sharing)
 * [DKAN as an Open Organization](https://docs.google.com/presentation/d/1ysKIGuSEmSQ9cRjxpEURK95MgqMCQ02uCVv7vTV5z28/edit?usp=sharing)
-* [DKAN Guide to Open Data](https://getdkan.org/opendataguide/)
-* [DKAN Documentation](https://docs.getdkan.com/)
 
 ## Content check-in
 
