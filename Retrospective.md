@@ -1,4 +1,4 @@
-Project DKAN retrospectives on held monthly (fourth Fridays) to evaluate:
+Project DKAN retrospectives on held monthly on the fourth Friday to evaluate:
 
 * what worked well
 * what didn't work well
