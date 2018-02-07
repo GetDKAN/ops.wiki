@@ -8,3 +8,5 @@ Official DKAN accounts:
 * [Drupal](https://www.drupal.org/project/dkan)
 * [Eventbrite](https://www.eventbrite.com/o/dkan-14793986036)
 * [MailChimp](http://eepurl.com/c02C4T)
+* [Facebook](https://www.facebook.com/GetDKAN/)
+* [LinkedIn](https://www.linkedin.com/company/dkan/)
