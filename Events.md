@@ -1,6 +1,7 @@
 ## Overview
 
-* https://getdkan.org/events
+* [DKAN events](https://getdkan.org/events)
+* Event/ticket management via [Eventbrite](https://www.eventbrite.com/o/dkan-14793986036)
 
 ## DKAN Summit
 
