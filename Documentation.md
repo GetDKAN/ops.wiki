@@ -13,4 +13,4 @@ The Project DKAN documentation team meets monthly on the first to review documen
 
 ## Documentation planning check-in
 
-* - [create new issue ticket](https://github.com/GetDKAN/ops/issues/new) (use 'Documentation check-in' checklist)
+* [create new issue ticket](https://github.com/GetDKAN/ops/issues/new) (use 'Documentation check-in' checklist)
