@@ -1,7 +1,10 @@
 ## Overview
 
 * DKAN documentation: https://docs.getdkan.com
-* DKAN documentation team meets monthly
+
+## Calendar
+
+The Project DKAN documentation team meets monthly on the first to review documentation strategy and execution.
 
 ## How to update docs
 
