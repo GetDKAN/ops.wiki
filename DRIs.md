@@ -2,7 +2,7 @@ Each area of Project DKAN work is led by these [directly responsible individuals
 
 * Product development (Dan Feder, Gerardo Gonzalez, Kim Davidson)
 
-* Community ()
+* Community
 - Social media (Stefanie Gray)
 - Newsletter (Kim Davidson)
 - Website (Luke Fretwell)
